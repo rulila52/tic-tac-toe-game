@@ -1,0 +1,160 @@
+.statusBar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md) var(--space-lg);
+  width: min(400px, 90vw);
+  animation: fadeIn var(--transition-normal) both;
+}
+
+/* ── Connection Badge ──────────────────────────────────────────────────── */
+.connectionBadge {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: var(--space-2xs) var(--space-sm);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-glass);
+  color: var(--color-text-muted);
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.connected {
+  color: var(--color-success);
+  border-color: rgba(105, 255, 133, 0.3);
+}
+.connecting {
+  color: var(--color-warning);
+  animation: pulse 1s ease infinite;
+}
+.disconnected {
+  color: var(--color-text-muted);
+}
+.error {
+  color: var(--color-error);
+  border-color: rgba(255, 82, 82, 0.3);
+}
+
+/* ── Mark Badge ────────────────────────────────────────────────────────── */
+.markBadge {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  padding: var(--space-2xs) var(--space-sm);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-glass);
+}
+
+.markX strong {
+  color: var(--color-x);
+}
+.markO strong {
+  color: var(--color-o);
+}
+
+/* ── Error ─────────────────────────────────────────────────────────────── */
+.errorMsg {
+  font-size: var(--text-sm);
+  color: var(--color-error);
+  text-align: center;
+  padding: var(--space-xs) var(--space-md);
+  background: rgba(255, 82, 82, 0.08);
+  border: 1px solid rgba(255, 82, 82, 0.2);
+  border-radius: var(--radius-md);
+  width: 100%;
+}
+
+/* ── Turn Message ──────────────────────────────────────────────────────── */
+.turnMsg {
+  font-size: var(--text-md);
+  font-weight: 600;
+  text-align: center;
+}
+
+.myTurn {
+  color: var(--color-success);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.opponentTurn {
+  color: var(--color-text-muted);
+}
+
+/* ── Result ────────────────────────────────────────────────────────────── */
+.resultMsg {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  font-family: var(--font-mono);
+  text-align: center;
+  animation: scaleIn 300ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.win {
+  color: var(--color-success);
+  text-shadow: 0 0 16px rgba(105, 255, 133, 0.5);
+}
+.lose {
+  color: var(--color-error);
+}
+.draw {
+  color: var(--color-warning);
+}
+
+/* ── Actions ───────────────────────────────────────────────────────────── */
+.actions {
+  display: flex;
+  gap: var(--space-sm);
+  margin-top: var(--space-xs);
+}
+
+.btnPrimary {
+  padding: var(--space-sm) var(--space-xl);
+  background: linear-gradient(135deg, var(--color-x), #0098ff);
+  color: #000;
+  font-weight: 700;
+  font-size: var(--text-sm);
+  border-radius: var(--radius-md);
+  transition:
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+  letter-spacing: 0.03em;
+}
+
+.btnPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px var(--color-x-glow);
+}
+
+.btnPrimary:active {
+  transform: translateY(0);
+}
+
+.btnSecondary {
+  padding: var(--space-sm) var(--space-lg);
+  background: var(--color-bg-glass);
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.btnSecondary:hover {
+  background: var(--color-bg-glass-hover);
+  color: var(--color-text-primary);
+}

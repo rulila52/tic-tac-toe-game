@@ -1,0 +1,35 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  padding: var(--space-md);
+}
+
+.gameLayout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+  width: 100%;
+  padding-top: var(--space-xl);
+  padding-bottom: var(--space-2xl);
+  animation: fadeIn var(--transition-slow) both;
+}
+
+.gameHeader {
+  width: min(400px, 90vw);
+}
+
+.roomLabel {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.roomLabel strong {
+  color: var(--color-text-secondary);
+}
